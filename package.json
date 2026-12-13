@@ -1,0 +1,16 @@
+{
+  "name": "ai-round-rate-limiter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24 <25" },
+  "scripts": {
+    "dev": "node src/server.ts",
+    "reset": "node scripts/reset.ts",
+    "check": "tsc --noEmit",
+    "test": "node --test test/smoke.test.ts",
+    "grade": "node --test test/grade.test.ts",
+    "bench": "node scripts/bench.ts"
+  },
+  "devDependencies": { "@types/node": "^24.0.0", "typescript": "^5.9.3" }
+}
